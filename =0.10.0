@@ -1,0 +1,25 @@
+Collecting mediapipe
+  Downloading mediapipe-0.10.31-py3-none-manylinux_2_28_x86_64.whl.metadata (9.7 kB)
+Collecting absl-py~=2.3 (from mediapipe)
+  Downloading absl_py-2.3.1-py3-none-any.whl.metadata (3.3 kB)
+Requirement already satisfied: numpy in ./env/lib/python3.12/site-packages (from mediapipe) (2.2.6)
+Collecting sounddevice~=0.5 (from mediapipe)
+  Downloading sounddevice-0.5.3-py3-none-any.whl.metadata (1.6 kB)
+Collecting flatbuffers~=25.9 (from mediapipe)
+  Downloading flatbuffers-25.12.19-py2.py3-none-any.whl.metadata (1.0 kB)
+Collecting CFFI>=1.0 (from sounddevice~=0.5->mediapipe)
+  Using cached cffi-2.0.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.6 kB)
+Collecting pycparser (from CFFI>=1.0->sounddevice~=0.5->mediapipe)
+  Using cached pycparser-2.23-py3-none-any.whl.metadata (993 bytes)
+Downloading mediapipe-0.10.31-py3-none-manylinux_2_28_x86_64.whl (10.3 MB)
+   ━━━━ 10.… 33.6 eta 0:0…
+        MB   MB/s         
+Downloading absl_py-2.3.1-py3-none-any.whl (135 kB)
+   ━━━━ 135… 25.1 eta 0:0…
+        kB   MB/s         
+Downloading flatbuffers-25.12.19-py2.py3-none-any.whl (26 kB)
+Downloading sounddevice-0.5.3-py3-none-any.whl (32 kB)
+Using cached cffi-2.0.0-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (219 kB)
+Using cached pycparser-2.23-py3-none-any.whl (118 kB)
+Installing collected packages: flatbuffers, pycparser, absl-py, CFFI, sounddevice, mediapipe
+Successfully installed CFFI-2.0.0 absl-py-2.3.1 flatbuffers-25.12.19 mediapipe-0.10.31 pycparser-2.23 sounddevice-0.5.3
